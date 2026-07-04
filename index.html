@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Free browser-based photo editor and document tools for CSC center owners. Crop, resize, compress images and manage PDFs — all locally, no uploads.">
+    <title>CSC Tools — Photo Editor & Document Utilities</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header id="app-header">
+        <div class="header-inner">
+            <button id="btn-home" class="header-home-btn" onclick="CSC.showHome()" title="Go to Home">
+                <span class="header-logo">🏛️</span>
+                <span class="header-title">CSC Tools</span>
+            </button>
+            <span class="header-tagline">Photo Editor & Document Utilities</span>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="app-main">
+        <!-- Home Screen: Tool Grid -->
+        <section id="home-screen">
+            <h1 class="home-heading">Choose a Tool</h1>
+            <div class="tool-grid">
+                <button class="tool-tile" onclick="CSC.showTool('photo-editor')">
+                    <span class="tool-icon">🖼️</span>
+                    <span class="tool-name">Photo Card Editor</span>
+                    <span class="tool-desc">Crop, resize, add name & DOB</span>
+                </button>
+                <button class="tool-tile" onclick="CSC.showTool('photo-cropper')">
+                    <span class="tool-icon">✂️</span>
+                    <span class="tool-name">Photo Cropper</span>
+                    <span class="tool-desc">Free-form crop with aspect ratios</span>
+                </button>
+                <button class="tool-tile" onclick="CSC.showTool('signature-cropper')">
+                    <span class="tool-icon">✍️</span>
+                    <span class="tool-name">Signature Cropper</span>
+                    <span class="tool-desc">Clean & crop signatures</span>
+                </button>
+                <button class="tool-tile" onclick="CSC.showTool('image-compressor')">
+                    <span class="tool-icon">📦</span>
+                    <span class="tool-name">Image Compressor</span>
+                    <span class="tool-desc">Compress to target file size</span>
+                </button>
+                <button class="tool-tile" onclick="CSC.showTool('passport-converter')">
+                    <span class="tool-icon">📷</span>
+                    <span class="tool-name">Passport Photo</span>
+                    <span class="tool-desc">Convert to passport & stamp sizes</span>
+                </button>
+                <button class="tool-tile" onclick="CSC.showTool('print-layout')">
+                    <span class="tool-icon">🖨️</span>
+                    <span class="tool-name">Print Layout</span>
+                    <span class="tool-desc">Tile photos for A4 printing</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Tool Container (tools render here) -->
+        <section id="tool-container" class="hidden"></section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="app-footer">
+        <p>CSC Tools — All processing happens locally in your browser. No data is uploaded.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/app.js"></script>
+    <script src="js/photo-editor.js"></script>
+    <script src="js/photo-cropper.js"></script>
+    <script src="js/signature-cropper.js"></script>
+    <script src="js/image-compressor.js"></script>
+    <script src="js/passport-converter.js"></script>
+    <script src="js/print-layout.js"></script>
+</body>
+</html>
